@@ -211,3 +211,62 @@ Egy 4 gyermekes család története (12-13. oldal) rávilágít a következő hi
 #### 3.3. Autófinanszírozás
 - "Ne felejtsük el a kocsi fenntartási, biztosítási, stb. költségeit is figyelembe venni vásárláskor, ne csak a hitel havi részlete lebegjen a szemünk előtt." (36. oldal)
 - "Az autófinanszírozási ügyletek sok embert tettek tönkre a válságot követően, nagyon gondos elemzést követően érdemes csak felvenni őket!" (36. oldal)
+- "A finanszírozó cégek olyan versenybe mentek bele a 2008-as válságot megelőzően... már önerő nélkül is adtak... nagy értékű autókat... amikor a bank visszavette az autót... akkor derült ki, hogy még akár évekig kell fizetni az ügyletet úgy, hogy az autónak már se híre, se hamva…." (39. oldal)
+
+---
+
+## VII. rész: Lakossági hitelek (2. rész) – Jelzáloghitelek és Állami támogatások
+
+### 1. Jelzáloghitelek és a lakásszerzés kényszere
+"Hazánkban nem vált általánossá a lakásbérlet... az értékrendünkben a lakástulajdon a biztonságot jelenti. A családi fészek megszerzése az egyik kiemelt életcél. Azonban... havi jövedelméből egy átlag fiatal képtelen lenne megtakarítással egy lakást... megvásárolni, így csak egy megoldás adódik: vegyünk lakást hitelből." (40. oldal)
+
+#### 1.1. A devizahitel-tragédia tanulságai
+"A devizahitel felvételénél mindenkivel aláíratnak egy nyilatkozatot, hogy tudatában van a felmerülő kockázatoknak... Ennek ellenére sokan gondolták azt, hogy ha az első pár havi részletük kifizetésére képesek, akkor felvehetik a hitelt." (40. oldal)
+"2008. év végére eljutottunk oda, hogy a háztartások részére nyújtott összes hitel 70%-a már devizahitel volt!" (40. oldal)
+
+**Történelmi kontextus és veszteségek:**
+- **Kampányok:** "Az első kampány a nagyon kedvező forint alapú kamattámogatott hitelekhez kapcsolódott 1990-93 között. A másik ilyen roham a devizahitelek bevezetéséhez kapcsolódott és egészen a 2008-as válságig tartott." (40. oldal)
+- **Devizanemek:** "Jen esetében voltak a legnagyobbak a veszteségek, ezt követte a frank és az euró. A sorrend pont az ellenkezője a kamatmérték alapján felállítható banki listának... az árfolyam tényező hatása erősebb volt a kamaténál." (41. oldal)
+
+**Mentőövek és következmények:**
+- **Végtörlesztés:** "Három év is eltelt, mire a gazdagoknak mentőövet nyújtottak a kedvezményes árfolyamon (svájci frank esetén 180 Ft) történő végtörlesztés lehetőségével. ... Az összes devizahitel kb. harmada szűnt meg a végtörlesztéssel." (41. oldal)
+- **Nemzeti Eszközkezelő (NET):** "2012-ben kezdte meg a legnagyobb bajban lévők ingatlanjainak az átvételét... 2016. őszén fogyott el, addig 107 milliárd forintot költöttek el és ebből 35 ezer ingatlant vásároltak meg." (42. oldal)
+- **Elszámoltatás:** "A kormány becslése szerint az elszámolás a bankszektornak közel 1000 milliárd forintos terhet jelentett." (42. oldal)
+
+#### 1.2. Forintosítás és kamatperiódus
+"Erre most egy törvényileg rögzített árfolyamon – svájci frank esetében 256,5 Ft- került sor... valóban nagy segítség volt a forintosítás…." (42. oldal)
+"Ezeknél a feltételeknél 3-6 havi BUBOR alapú kamatperiódus került megállapításra... Senki sem hívta fel arra a figyelmüket, hogy válasszanak hosszabb – legalább 5 éves kamatperiódusú szerződést, hogy a kamatkockázatot csökkentsék." (42. oldal)
+"Egy jelzáloghitelnél nem pár évben, hanem 5-15 évben kell gondolkozni, ezért jól döntenek, akik 5 évre fix kamat mellett veszik fel a lakáshitelüket – fő a kiszámíthatóság." (43. oldal)
+
+### 2. Szigorodó szabályozás és a "Fair Bank"
+"A kormány a teljes hitelezési folyamat szigorítását is szerette volna elérni, így a banki elszámoltatás mellett a Fair banki működés feltételeit is újraszabályozta." (44. oldal)
+
+**Fair Banki szabályok:**
+- **Szerződés előtti tájékoztatás:** "Jelzáloghitel-szerződés esetén pedig az ügyfélnek a szerződés aláírása előtt hét munkanappal meg kell kapnia a banktól a szerződés szövegét." (44. oldal)
+- **Kamatmódosítás korlátai:** "A legfeljebb hároméves, fix kamatozású hitelek esetén nem kerülhet sor kamatemelésre... Három évnél hosszabb futamidő esetén a hitelezőnek legalább hároméves kamatperiódusokban előre kell rögzítenie a kamatfelárat." (44. oldal)
+- **Díjemelés:** "A hitelező legfeljebb a KSH által közzétett fogyasztói árindex mértékével emelheti meg a díjat... Mindezt a bank évente egyszer, április 1-jei hatállyal teheti meg." (44. oldal)
+
+**Fogyasztóbarát lakáshitelek:** "Az MNB... olyan keretrendszert alakított ki, amelyben a banki hitelek könnyebben átláthatóak és összehasonlíthatóak. ... Előnyben részesítik a fix kamatozású hiteleket." (45. oldal)
+
+### 3. Lakástámogatási rendszerek (CSOK, CSOK Plusz, Babaváró)
+
+#### 3.1. Mi számít új lakásnak?
+"2008. július 1-jén vagy később kiadott építési engedéllyel rendelkező összkomfortos lakás, amely a kérelem benyújtásának időpontjában használatbavételi engedéllyel... rendelkezik." (48. oldal)
+
+#### 3.2. Falusi CSOK (2024-es szabályok)
+... (összegek változatlanok) ...
+
+#### 3.3. CSOK Plusz és Babaváró részletek
+... (korábbi jegyzetek változatlanok) ...
+
+#### 3.4. Veszélyek, szankciók és banki "trükkök"
+- **Approbáció/Hitelbírálati díj:** "Ha nem kérünk hitelt [csak támogatást], akkor az elbírálásnak van díja. ... A támogatás összegének 1,5%-a, maximum 30 000 Ft lehet a bírálat díja." (48. oldal)
+- **Késedelmi kamat büntetés:** "A 10 millió Ft-os összeget az alapkamat ötszörösére rúgó késedelmi kamattal kell visszafizetni." (48. oldal)
+
+**Tanulságos olvasói példák:**
+1. **Értékbecslés manipulálása:** Egy építési hitelnél a bank 40%-os készültséget állapított meg (miközben az értékbecslő szerint 50% felett volt), hogy "jóval magasabb több hitelt akarjanak most ránk erőltetni, mint amire nekünk valóban szükségünk lenne!" (49. oldal)
+2. **A munkahelyváltás csapdája:** Egy ügyfelet rábeszéltek egy hitelkártyára, de mivel közben változott a munkahelye (amiről a bankot nem értesítette azonnal), a bank "csalás" miatt visszautasította és feltette az adóslistára (BAR). "Még ma is adóslistás vagyok." (49. oldal)
+
+### 4. A szülői segítség és megtakarítás
+"A gyermekük lakásvásárlására már akár annak megszületésekor gondolni kell és folyamatos megtakarítással... tudnak a gyermekeiknek segíteni... Különben a gyerekünknek nem tudni, hogyan lesz lakása." (45. oldal)
+"Lakástakarékok: 2018-ban az állami támogatása megszűnt, ettől kezdve a konstrukció elvesztette legfontosabb „vonzerejét”." (46. oldal)
