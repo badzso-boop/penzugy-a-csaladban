@@ -270,3 +270,63 @@ Egy 4 gyermekes család története (12-13. oldal) rávilágít a következő hi
 ### 4. A szülői segítség és megtakarítás
 "A gyermekük lakásvásárlására már akár annak megszületésekor gondolni kell és folyamatos megtakarítással... tudnak a gyermekeiknek segíteni... Különben a gyerekünknek nem tudni, hogyan lesz lakása." (45. oldal)
 "Lakástakarékok: 2018-ban az állami támogatása megszűnt, ettől kezdve a konstrukció elvesztette legfontosabb „vonzerejét”." (46. oldal)
+
+---
+
+## VIII. rész: Banki adóslista (KHR) és adósságrendezés
+
+### 1. A Központi Hitelinformációs Rendszer (KHR / BAR)
+"Célja, hogy támogassa a pénzügyi intézmények üzleti tevékenységét... csökkentse a hitelnyújtás kockázatát. ... A KHR nyilvántartásába minden természetes és jogi személy... bekerülhet, ha hitelviszony alanyává válik." (50. oldal)
+
+**Hogyan lehet bekerülni hitel nélkül is?**
+"Hitelszerződés megkötése nélkül is bekerülhet valaki az adósnyilvántartásba, amennyiben hitelszerződés megkötésének kezdeményezése során valótlan adatot közöl, hamis vagy hamisított okiratot használ." (50. oldal)
+
+#### 1.1. Pozitív és negatív lista
+"A KHR úgynevezett teljes listás nyilvántartás, vagyis mind pozitív információkat (a kötelezettségeiket rendben fizető adósok tekintetében), mind pedig negatív adatokat... tartalmaz." (51. oldal)
+- **Nyilatkozat:** "Az ügyfél nyilatkozatával meghatározhatja, hogy a rögzített hiteladatok a bankok számára lekérdezhetőek-e... A nyilatkozattételi lehetőség nem vonatkozik a hitelmulasztásokra, bankkártya-visszaélésekre és csalásokra." (51. oldal)
+
+#### 1.2. Elévülés és lekerülés
+- **Rendezett mulasztás:** "Abban az esetben, ha a mulasztás banki veszteség nélkül rendezve lett, a mulasztási adatok... a rendezéstől számított egy évig továbbra is láthatóak a rendszerben." (52. oldal)
+- **Rendezetlen mulasztás:** "Ha a mulasztás nem került rendezésre... akkor a mulasztás által érintett ügylet a lezárástól számított 5 évig (a mulasztástól számított legfeljebb 10 évig) látható a rendszerben." (52. oldal)
+
+**Jogorvoslat a KHR ellen:**
+"Ha valaki úgy gondolja, hogy indokolatlanul került fel a listára, kifogással élhet a hitelintézetnél, a panaszt tizenöt napon belül ki kell vizsgálni és az eredményről írásban tájékoztatni az ügyfelet. Ha a beadványnak helyt adnak, két napon belül törölni kell az adatokat a listáról. Elutasítás esetén az ügyfél harminc napon belül pert indíthat, a bíróságnak pedig harminc napon belül ki kell tűznie a tárgyalást." (52. oldal)
+
+### 2. Adósságrendezés és a "rossz adósok" sorsa
+"Sajnos azok számára, akik késedelme elérte a 90 napot, már semmilyen adósságrendezési megoldás nincs. A bankok nem adnak hitelt „rossz adósoknak”." (52. oldal)
+"Az a véleményem, hogy... az adósságrendezés már valódi segítséget nem is jelentett, hiszen nem történik más, mint a futamidő növelése... Ez pedig többnyire már csak a vég elodázását jelentette." (52. oldal)
+
+#### 2.1. Uzsora hitelek
+"Sokan magánhitelt vettek fel... ami többnyire szintén a ház elvesztését jelentette... 2009-től az üzletszerűen elkövetett uzsoráskodásért három évet, a bűnszövetkezetben való elkövetésért pedig öt évet is kaphatnak." (53. oldal)
+
+### 3. Az ügyfelek jogai és a banki erőfölény
+"Az ügyfélnek csak ahhoz [van joga], hogy rendre megfizesse a tartozását." (54. oldal)
+"Aki már ült közjegyzőnél és hallgatta a bankkal kötendő hitelszerződésének szövegét... az tudja, hogy mit érez a halálraítélt. Na nem az utolsó vacsora elfogyasztásakor, hanem amikor a „zsámolyt” rúgják ki a lába alól…" (55. oldal)
+
+#### 3.1. Banki biztosítékok (A bank jogai)
+- **Inkasszós jog:** "Bármelyik megjelölt bankszámlánkról egyoldalúan joga van a hitel felmondását követően a pénzünket elvinni." (55. oldal)
+- **Elidegenítési és terhelési tilalom:** "Semmit sem tehetek az ingatlannal a bank engedélye nélkül." (55. oldal)
+- **Engedményezés:** "A bank a hitelszerződéseknél biztosítékokat köt ki... a sokadik adóstárs vagy kezes bevonása is jelentős mértékben csökkenti a bank kockázatát." (55. oldal)
+
+#### 3.2. A költségek és díjak "kreativitása"
+A könyv egy "gyöngyszem" listát közöl a banki díjakról (56. oldal):
+- Hitelbírálati díj, monitoring díj, fedezetkezelési díj, rendelkezésre tartási jutalék.
+- Felszólítási díj, egyenleg közlés díja, devizanem váltási díj.
+- "A bank mindig először a felmerült költségeket, a késedelmi kamatot, ügyleti kamatot vonja le, majd az esetlegesen fennmaradó részt fordítja csak a fennálló tőke tartozás törlesztésére." (57. oldal)
+
+**A feltételek egyoldalú módosítása – A bank korlátai:**
+"Ma már szerencsére minden fontos szerződési feltételt csak akkor módosíthat a bank, ha az előírt pénzpiaci körülmények változása ezt indokolja." (55-56. oldal)
+"Amennyiben mi szeretnénk a szerződés feltételein változtatni, akkor minden módosításnak költsége van és a banknak jogában áll a módosítási kérelmünket elutasítani." (56. oldal)
+
+**Jogi érvelés az egyoldalú módosítások ellen (Olvasói levél):**
+"Egy szerződés mindig kétoldalú. Olyan nincs, hogy az egyik félnek bármilyen feltételt jogában áll egyoldalúan módosítani, míg a másik félnek csak tűrni kötelessége. Ez tipikusan előnytelen szerződés, mely az egyik felet a másikkal szemben aránytalanul előnyös helyzetbe hozza, tehát jogilag nem megfelelő!" (58. oldal)
+
+### 4. Panaszkezelés: Hova fordulhatunk?
+- **Első lépés:** Közvetlenül a pénzügyi szervezethez. "A pénzügyi szervezet minden olyan esetben... köteles a panasszal kapcsolatos álláspontját és intézkedéseit indoklással ellátva írásba foglalni, és az ügyfélnek a panasz beérkezését követő 15 napon belül azt megküldeni." (59. oldal)
+- **Második lépés:** MNB (korábban PSZÁF). "A felügyelethez ugyanis bárki bejelentéssel vagy panasszal élhet... [aki] a fogyasztókkal szembeni tisztességtelen kereskedelmi gyakorlat tilalmáról szóló törvénybe ütköző magatartást észlel." (60. oldal)
+- **Békéltető Testület:** "A békéltető testület határozata ugyanakkor csak akkor kötelezi a pénzügyi szervezetet, ha annak előzetesen alávetette magát." (60. oldal)
+
+### 5. Tanulságos történetek (Olvasói levelek kivonata)
+- **A kezes rémálma:** Egy kezes házát árverezték el, mert az adós 4 hónap után nem fizetett. A hitel 8,5M-ról 16M-ra nőtt 6 év alatt, a bank pedig megtagadta az elszámolás bemutatását. (52-53. oldal)
+- **A behajtási csapda:** Egy munkanélkülivé vált ügyfél halasztást kért, de a bank (ígérete ellenére) BAR listára tette, majd felmondta a szerződést, miközben a kérelem még "elbírálás alatt" volt. (53-54. oldal)
+- **Az autóhitel "visszaadása":** Az ügyfélnek azt mondták, ha nem fizet, megszűnik a hitel. Valójában a bank mélyen forgalmi érték alatt számította be az autót, és további 920.000 Ft-ot követelt rajta. (60. oldal)
