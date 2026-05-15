@@ -1,0 +1,213 @@
+# dr. Tatár Attila: Pénzügyek a családban - Részletes tematikus jegyzetek
+
+## I. rész: A családi költségvetés és a pénzügyi tudatosság
+
+### 1. Pénzügyi alapvetések és a generációs szemléletváltás
+"A pénzügyi ismereteit mindenki gyerekként a családjában kezdi el gyűjtögetni... Előbb-utóbb azt is megtanuljuk, hogy csak annyi kiadást szabad vállalnunk, amennyit még lehetőségeink határain belül, felvállalható kockázatok mellett kézben tudunk tartani." (6. oldal)
+
+**A "takaró" elve vs. fogyasztói társadalom:**
+"Szüleinket még úgy nevelték, hogy csak addig nyújtózkodjanak, ameddig a takarójuk ér és ne költsenek többet, mint amennyit keresnek, sőt inkább valamicskét tegyenek félre. Mára ez utóbbi a „fogyasztói társadalom” nyugati civilizációban történt általánossá válásával átadta a helyét a „ma megszerezheted, akkor miért ne élvezd” értékrendnek. Mert megérdemled és a szomszédnak is van…" (6. oldal)
+
+### 2. A költségvetés és a pénzügyi terv mélyelemzése
+"A legjobb az, ha van egy hosszú távú, akár egész életünkre szóló pénzügyi tervünk és egy folyamatosan figyelt, „karbantartott” költségvetésünk. A terv ráépül a tudásunkra, lehetőségeinkre és céljainkra. Azokkal összhangban készül el, azok pénzügyi „lenyomata”." (7-8. oldal)
+
+**A családi költségvetés részletes elemei (A könyv mintája alapján):**
+- **BEVÉTELEK (Havi):** Nettó fizetés, nyugdíj, ösztöndíj, ellátás; Munkáltatói támogatások (étkezési jegy, bérlet); Mellékállás; Borravaló; Családi pótlék; Állami támogatások (TGYÁS, GYES, GYED, anyasági); Gyerekek utáni egyéb bevétel (gyerektartás); Bérleti díjbevétel (lakás, föld).
+- **ÉVES bevételek:** Jutalom, prémium éves nettója; SZÉP kártya éves összege; Megtakarításból származó jövedelem; Iskolakezdési támogatás.
+- **KIADÁSOK (Havi):** Rezsi; Kommunikáció (Telefon, internet, TV); Ingatlanhoz kapcsolódó kiadások (biztosítás, adó, javítás); Közlekedés (bérlet, üzemanyag, biztosítás, adó, szerviz); Hitel, tartozás havi összege; Iskolai/óvodai/bölcsődei kiadások; Étterem, szórakozás (mozi, színház, utazás); Bevásárlás (élelmiszer, ruházat, gyógyszer, háziállat); Szolgáltatások (orvos, fodrász, kozmetikus, bejárónő, bébiszitter); Élvezeti cikkek (dohányzás, alkohol).
+- **Rendkívüli kiadások:** Nagyobb eszközök vásárlása, ajándékozás, nyaralás. (7. oldal)
+
+### 3. Fogyasztási statisztikák és az infláció tettenérése
+"Érdemes ezeket [a költségvetéseket] rendszeresen elővenni, hiszen ilyen módon érhető tetten a legpontosabban az infláció: mennyit is romlik a pénzünk vásárlóértéke?" (6. oldal)
+
+**Háztartások fogyasztási kiadásai (%) - Összehasonlítás:**
+| Megnevezés | EU-27 (2013) | Mo. (2013) | Mo. (2016) |
+| :--- | :---: | :---: | :---: |
+| Élelmiszer | 14% | 18,3% | 24,6% |
+| Szesz, dohányáru | 5,0% | 8,2% | 3,4% |
+| Ruha, lábbeli | 4,1% | 2,8% | 4,2% |
+| Lakásszolgáltatás | 20,5% | 20,6% | 19,3% |
+| Egészségügy | 3,3% | 4,4% | 5,0% |
+| Közlekedés | 11,4% | 13,0% | 11,9% |
+| Hírközlés | 2,6% | 3,8% | 6,8% |
+| Szabadidő, kultúra | 7,6% | 7,4% | 7,0% |
+| Oktatás | 0,9% | 1,6% | 0,9% |
+| Egyéb | 25,9% | 15,8% | 12,7% |
+"Látható, hogy az EU átlagnál többet költünk élelmiszerre és kevesebb az egyéb fogyasztásra használható „szabad” kiadások aránya." (8-9. oldal)
+
+### 4. Kockázatok és élethelyzetek – Miért elengedhetetlen a tartalék?
+"Sokan gondolják úgy, hogy ha képesek mindent kifizetni a bevételeikből, akkor nem kell ezzel különösebben foglalkozni. Akkor jönnek rá, hogy ez nem így van, amikor valami váratlan dolog felborítja a kialakult rendet." (9. oldal)
+
+**Kockázati és statisztikai adatok (Magyarország):**
+- **Balesetek:** Közlekedési balesetben több mint 15 ezren sérültek meg 2014-ben, 3,6%-uk halálos. Tűzesetek száma: 27.260/év.
+- **Munkanélküliség:** A munkaképes korosztály 70%-a bírt munkaviszonnyal 2019-ben. "A munkanélküliség komoly veszély... munkahelyváltás esetén is előfordulhat, hogy hónapokig nem kapunk fizetést." (10. oldal)
+- **Válások:** "Az 1980-as években még 1000 házasságkötésre 346 válás jutott, a 2000-es években már 1000 házasságkötésre 562 válás jut." (10. oldal)
+- **Halálozási esélyek:** Repülőgép baleset: 0,0005%; Autóbaleset: 0,7%; **Szív-érrendszeri betegség: 47%!** (10. oldal)
+
+**Tanulság:** "Tartalékok nélkül a váratlan események súlyos gondokat okozhatnak a családok életében. Legalább 6 havi megélhetést biztosító tartalékkal mindenkinek rendelkeznie kellene!" (11. oldal)
+
+### 5. Bevételek és kiadások mélyebb elemzése
+"A költségvetés végül a család életének hű tükörképe lesz. Mutatni fogja értékeinket, céljainkat, leképezi döntéseinket... Lemondunk a mai szabadidőnkről, és többletmunkát vállalunk a magasabb jövedelem elérése érdekében vagy szórakozunk, éljük az életünket és esetleg többet költünk, mint amennyit megkeresünk? Ezek a döntések nem csak pusztán anyagi természetűek, személyiségünket, egész értékrendünket is kiolvashatjuk belőlük." (11. oldal)
+
+**Váratlan kiadások és a csapda:**
+"A váratlan kiadások fedezhetőek hitelfelvétellel is, azonban gyakran láttam példát arra, hogy a család eladósodása ilyen váratlan kiadásokkal kezdődött, később pedig már nem tudták a hitel megnövekedett terhei miatt a pénzügyeiket kézben tartani." (12. oldal)
+
+### 6. A "Negatív példa" tanulságai (Olvasói levél elemzése)
+Egy 4 gyermekes család története (12-13. oldal) rávilágít a következő hibákra:
+- **Tőke nélküli ingatlanvásárlás:** "Pénzünk nem volt így egy forint nélkül vágtunk bele."
+- **Rejtett banki költségek:** Előre megköttetett életbiztosítás és lakáskassza (214e Ft), amit hitel-elutasítás esetén sem adtak vissza.
+- **Kényszerű költözés és munkahely elvesztése:** Az adósságspirál elvezetett a szülői ház megterheléséig (5m Ft CHF hitel), ahol a törlesztő 54e-ről 70e-re (majd többre) nőtt.
+- **Konklúzió:** "Alaposan meg kell gondolni, melyik bank mit nyújt és mit vesz el cserébe!" (11. oldal)
+
+### 7. Krízis-menedzsment: Hol lehet spórolni?
+"Meg vagyok győződve arról, hogy szinte minden háztartás képes a kiadásaiból időszakosan akár jelentősebb összegeket is lefaragni." (13. oldal)
+- **Élvezeti cikkek:** Alkohol, cigi, édesség, érzelmi alapú vásárlások.
+- **Tudatos vásárlás:** "Ne szaladjunk végig a kedvenc áruházunk hatalmas sorai között rutinból megvásárolva mindent... A lényeg a tudatosság és a tervszerűség." (13. oldal)
+
+---
+
+## II. rész: Egy kis filozófia – A fogyasztói társadalom csapdája
+
+### 1. A média és a manipulált döntések
+"Minden a fejekben dől el... Azt hisszük, hogy a demokrácia, a szabad döntés (akarat) megnyilvánulásának egyre fontosabb szerepe van életünkben, közben én úgy látom, hogy a média befolyása egyre nagyobb és nem is gondolnánk, hogy a döntéseink mögött nem a saját választásunk, hanem a „tanult” viselkedési normák, a manipulált, érzelmekre ható „környezet” állnak!!!" (14-15. oldal)
+
+### 2. A fogyasztás mint alapérték
+"A nyugati civilizáció a fogyasztásra épül, ez boldogulásunk alapja: fogyassz te is minél többet... A tárgyaink, az általuk képviselt értékrend rabjaivá váltunk, egyre több időnk megy el a munkával, amire azért van szükségünk, hogy minél többet tudjunk vásárolni." (15. oldal)
+
+"Ez a fogyasztói társadalom felpörgetésén alapuló modell - véleményem szerint - már nem szolgálja az emberiség közös érdekeit. Önpusztító és környezetromboló lett..." (15. oldal)
+
+### 3. Az egyéni felelősség válság idején
+"Nekünk kell az életünket kézben tartani, nem várhatjuk a megoldást az államtól, a szellemi és politikai elittől, senkitől sem... A túlélés alapja a bennünk lévő tudás és más értékek hasznosítása." (15-16. oldal)
+
+---
+
+## III. rész: Bankszámlák és banki szolgáltatások
+
+### 1. A számlanyitás egyéni szempontjai
+"Olyan bankszámlát nyissunk, ami megfelel a pénzügyi elképzeléseinknek... 2024-ben már olyan ösztönzőket vetnek be a bankok a számlanyitásnál, hogy egymásra licitálnak, hol mennyi jóváírás kerül az új számlát nyitók új számlájára." (17. oldal)
+
+**Online bankolás (Revolut, Wise):** "Egyre több családban, baráti társaságban terjed a Revolut használata... tudatos, ingyenes bankolás – nagyon kedvező deviza átváltási feltételekkel kiegészítve." (17. oldal)
+
+### 2. Milyen számlát válasszunk? (Élethelyzetek)
+- **Alap rezsi-fizetés:** "Olyan szolgáltatást igénybe vennünk, ami a legolcsóbb, legegyszerűbb dolgokat tartalmazza: internetbank, bankkártya." (19. oldal)
+- **Betéti vs. Hitelkártya:** "A betéti kártyával a számlánkon lévő pénzt tudjuk elkölteni... A hitelkártya esetében egy éves díj ellenében a meghatározott keret erejéig a bank pénzét kamatmentesen használhatjuk, ha a megadott határidőre a keretet mindig teljes mértékben feltöltjük." (19. oldal)
+- **Devizaszámla:** "Csak azoknak javaslom, akik sokat utaznak... A deviza kamatok szinte láthatatlan méretűre zsugorodtak." (19. oldal)
+
+### 3. A bankok üzleti modellje
+"Gondolkozzunk úgy, mint a bankok... Nekünk is arra kell gondolnunk minden banki szolgáltatás igénybevételekor, hogy hol fogja a bank a pénzét megkeresni? Amíg ezt nem látjuk tisztán, addig ne válasszuk az adott terméket." (20. oldal)
+
+### 4. Az ingyenes számlavezetés és a politika
+- **0 forintos számlák:** "Feltételei vannak: pl. a bank kiköti, hogy... folyamatosan egy nagyobb összeget a számlán kell tartanunk. Ekkor a ki nem fizetett betéti kamat a bank haszna." (21. oldal)
+- **Ingyenes készpénzfelvétel (300 000 Ft):** "2026. február 1-jétől belföldi lakóhellyel rendelkező személyek havonta két alkalommal, összesen 300 000 forintig díjmentesen vehetnek fel készpénzt bármely belföldi ATM-ből..." (22. oldal)
+
+### 5. Bankbiztonság és Adatvédelem
+- **SSL titkosítás:** 128 bites titkosítás, "páncélkapcsolat". (18. oldal)
+- **Adathalászat:** "Az adathalászok nem a banki rendszereket kísérlik meg feltörni, hanem 'kerülő úton', az ügyfeleket támadva próbálnak adatokat szerezni." (23. oldal)
+- **Felelősség:** "A kárt az ügyfél viseli, ha bizalmas adatait kiadja egy „adathalász” részére." (23. oldal)
+- **Revolut előnye:** "Az egyszer használatos bankkártya, amely teljes biztonsággal használható online vásárlásoknál." (23. oldal)
+
+---
+
+## IV. rész: Bankkártyák és hitelkártyák
+
+### 1. Alapfogalmak és típusok
+"A világon két nagy kártyatársaság működik a VISA és az Europay, amely később egybe olvadt a Mastercard kártyatársasággal... A kártya kapcsolódhat magánszemély és cég számlájához egyaránt." (25. oldal)
+
+**Kártyatípusok és elnevezések:**
+- **Electron:** "Csak POS terminál vagy ATM környezetben használható."
+- **Business:** "Társaságok részére kibocsátott kártya."
+- **Standard / Classic:** "Általános használatra, világszerte érvényes, forint vagy deviza alapú megoldás."
+- **Arany (Gold):** "Kiemelt ügyfelek részére szóló, extra szolgáltatást is nyújtó kártyatípus." (25. oldal)
+
+**Betéti vs. Hitelkártya:**
+- "A betéti számlán mindig megfelelő pénzfedezetnek... kell állnia, míg a hitelkártyánál egy hitelkeretet bocsátanak a rendelkezésünkre." (25-26. oldal)
+- "A betéti kártyáknál a saját pénzünket használjuk, hitelkártyát használva a saját pénzünket kamatoztathatjuk, miközben egy kamatmentesen hitelt használunk." (30. oldal)
+
+### 2. A kártyahasználat céljai és folyamata
+- **Vásárlás:** POS terminálokon keresztül.
+- **Készpénzfelvétel:** "Jellemzően ATM berendezésből történik, de előfordulhat pénztári, postai használat is." (26. oldal)
+- **Külföldi használat:** "A bármely valutában lebonyolított kártyahasználat elszámolása úgy történik, hogy... a legtöbb banknál kedvezményes banki középárfolyamon történik az ügyfél forint számlája terhére." (26. oldal)
+
+### 3. Biztonság: A "gyenge láncszem" és a védekezés
+"A bankkártyák hazai elterjedésének egyik komoly akadálya eleinte az volt, hogy nem sikerült az embereket meggyőzni arról, hogy a kártyahasználat biztonságos. Ami természetesen nem csoda, mert nem is volt az." (27. oldal)
+
+**Milyen biztonsági elemeket válasszunk?**
+- "Fénykép vagy gravírozott aláírás a kártyán."
+- "Szabályozható napi limit, cserélhető PIN kód."
+- "Műveletekről értesítő mobilbank szolgáltatás."
+- "Kártyához kapcsolódó biztosítás, sürgősségi kártyapótlás lehetősége." (27. oldal)
+
+**Hogyan vigyázzunk a kártyára?**
+- "Kártyánkra minden esetben úgy vigyázzunk, mintha készpénz lenne; soha ne tévesszük szem elől."
+- "Legyünk tisztában vele, hogy ki férhet a kártyánkhoz. Ne adjuk kölcsön kártyánkat! Amennyiben valamely családtagunk... kölcsönveszi, az így végrehajtott tranzakciókért mi vagyunk a felelősek!" (28. oldal)
+- **Bizonylatok:** "Amennyiben kártyánk adatait tartalmazó vásárlási vagy készpénzfelvételi bizonylatot eldobjuk... a kártyaadatokkal esetlegesen vissza lehet élni." (28. oldal)
+
+### 4. A hitelkártya mélyelemzése – Előnyök és csapdák
+"Ez a termék óvatlan kezekben, nem kellően tudatos használat esetén könnyen vezeti a tulajdonosát az eladósodás útjára." (30. oldal)
+
+**A hitelkártya működése:**
+- "A kamat felszámítására csak abban az esetben kerül sor, amennyiben a havi elszámolás időpontjáig a hitelkeret igénybevett összegét nem törlesztjük."
+- "Amennyiben hónapon túli időszakban is igénybe kívánjuk venni a hitelkeretet, akkor csak egy kisebb összeget (5-10 %) kell törlesztenünk... a hitelre pedig az adott (eléggé magas) kamatot felszámítják." (30. oldal)
+
+**A bank haszna (A felhasználó kára):**
+- "Csak azoknál az ügyfeleknél igazán jó üzlet ez a banknak, akik a hitelkeretet hosszabb időre igénybe veszik vagy figyelmetlenek és gyakran pár napos késedelemmel rendezik a havi befizetéseiket."
+- **Készpénzfelvétel csapdája:** "Készpénz felvételére használják a kártyát. (Ekkor már a pénzfelvétel napjától kamat felszámítására kerül sor!)" (30. oldal)
+
+---
+
+## V. rész: Modern fizetési rendszerek és digitális bankolás
+
+### 1. Azonnali átutalás (AFR)
+"2020. márciusában elindult a bankok közötti új átutalási rendszer... A törvény által előírt maximális idő 5 másodperc, tehát a rendszer... komoly konkurenciát teremt majd a mai bankkártyás fizetési megoldásoknak!" (31. oldal)
+
+**Feltételek (2023. szeptemberétől):**
+- Összeg 20 millió forint alatti.
+- Elektronikus úton indított.
+- Belföldi forintátutalás.
+- Egyedi megbízás. (31. oldal)
+
+### 2. Mobilbanki forradalom
+"A legtöbb utalást ma már ingyenes bankkártyás fizetéssel, e-számlák igénylésével tudjuk kiváltani." (19. oldal)
+"A felnőtt magyar internetezők már 89 százaléka használ okostelefont... Az okostelefon-tulajdonosok 71 százaléka szinte sosem kapcsolja ki telefonját, 55 százalék éjszaka is maga mellett tartja." (32. oldal)
+
+### 3. Érintés nélküli (NFC) technológia
+"A technológia lényege, hogy a terminál a fizetési művelet során nem lép fizikai kontaktusba a kártyával... Érintés nélküli fizetésnél – ha a tranzakció összege nem éri el a 15 ezer forintos értékhatárt – alapesetben még a PIN kódot sem kell megadni." (34. oldal)
+"A fizetés már nem csak bankkártyával lehetséges... hiszen az beépíthető a mobil telefonba is, de matricaként ráragasztható egy kulcstartóra is." (34. oldal)
+
+---
+
+## VI. rész: Lakossági hitelek (1. rész) – Alapelvek és fogyasztási hitelek
+
+### 1. A hitelezés alapfilozófiája
+"Sajnos keményen kell fogalmaznom és ki kell jelentenem azt a tényt, hogy a bankhiteleket nem a szegényeknek találták ki. Az emberek többsége azt hiszi, hogy annak valók a hitelek, akinek nincs egyáltalán pénze." (35. oldal)
+
+**Ki kaphat hitelt?**
+"A bankok... csak annak adnak hitelt, aki megfelelő háttérrel (életkor, munkahely, kezes, stb.) és főleg jövedelemmel rendelkezik. Tehát az kaphat hitelt, aki a céljait azonnal el szeretné érni, nem akar spórolni és várni, de már megfelelő jövedelemmel és egzisztenciával rendelkezik." (35. oldal)
+
+**Fontos változás (2010):** "A fedezet alapú hitelezés 2010. júniusától megszűnt, a bankoknak kötelező a jövedelmi viszonyokat vizsgálniuk - szerencsére!" (35. oldal)
+
+### 2. A THM (Teljes Hiteldíj Mutató) – Mire figyeljünk?
+"A hitelfelvétel kapcsán az ügyfél összes költségéről nyújt viszonyítási alapot, százalékos formában... a THM tartalmazza a hitel folyósításához kapcsolódó és a hitel szerződés szerinti normál igénybevételével kapcsolatban felmerülő összes kamat-, díj- és kezelési költséget." (35. oldal)
+
+**Amit NEM tartalmaz a THM:**
+- "A hitel folyósításától független... esetleges költségek, mint például a hitelbírálati díj, a rendelkezésre tartási jutalék, a hosszabbítási költség, a késedelmi kamat, a biztosítási-, garancia-, átutalási díjak." (35. oldal)
+- "Nem tartalmazza a mutató azokat a költségeket sem, amelyek nem a bankban merülnek fel (közjegyzői díj, értékbecslés)." (36. oldal)
+
+### 3. Fogyasztási hitelek mélyelemzése
+"A kialakult torz értékrendnek... köszönhetően hazánkban a fogyasztási hiteleket elég gyakran a szegények keresik... Azonban a „fekete jövedelmek” magas aránya miatt a bankok... magas kockázat miatt inkább „kamatfelárral” drágították ezeket a termékeket." (37. oldal)
+
+**A nemfizetés következményei:**
+"A behajtás során számtalan eszköz áll a bank/behajtó cég rendelkezésére: a fizetés egy részének (max 33%) letiltása, végrehajtás keretében ingó és ingatlan vagyontárgyak... lefoglalása. Aki nem tud fizetni, az hosszú évek keserves zaklatásaira, állandó fenyegetettségre készülhet fel." (38. oldal)
+
+#### 3.1. Személyi és gyorshitelek
+- **Személyi hitel:** "Max 5-7 éves futamidejű... a bank nem kér „tárgyi fedezetet”... 1 MFt feletti összegnél már nagyon meggondolja a bank... szeretnek biztosítást és/vagy kezest kikötni." (38. oldal)
+- **A szerző véleménye:** "A személyi hitelek... nem személyes fogyasztásra valók, hanem utolsó kétségbeesett lépésként az anyagi helyzet helyrebillentésére. (Adótartozás, betegség, stb.)" (38. oldal)
+- **Gyorshitelek:** "Heti törlesztés mellett, méregdrágán." (38. oldal)
+
+#### 3.2. Diákhitelek és lombard hitelek
+- **Diákhitel csapdája:** "A Diákhitel az egyik legdrágább megoldás! A csapda ott található, hogy a végtelenbe nyúlik a visszafizetése, így összegszerűen nagyon sok kamatot kell megfizetnünk, hiába alacsony a kamatláb." (36-37. oldal)
+- **Lombard hitel:** Akkor ajánlják, ha nem akarjuk a betéteket a lejárati idő előtt felbontani, "pedig más kölcsönök is alkalmazhatóak ilyen esetben, gyakran olcsóbb feltételekkel." (37. oldal)
+
+#### 3.3. Autófinanszírozás
+- "Ne felejtsük el a kocsi fenntartási, biztosítási, stb. költségeit is figyelembe venni vásárláskor, ne csak a hitel havi részlete lebegjen a szemünk előtt." (36. oldal)
+- "Az autófinanszírozási ügyletek sok embert tettek tönkre a válságot követően, nagyon gondos elemzést követően érdemes csak felvenni őket!" (36. oldal)
